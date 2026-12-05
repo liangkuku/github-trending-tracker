@@ -1,36 +1,34 @@
 # GitHub 热门项目日报
 
-> 📅 2026-12-04 | 自动生成
+> 📅 2026-12-05 | 自动生成
 
 ## 🔥 今日热门 (Daily Top 5)
 
 | 排名 | 项目 | 语言 | ⭐ Star | 📈 今日 |
 |:---:|------|:----:|-------:|-------:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 35.0k | +1.4k |
-| | ↳ A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | | | |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 332.6k | +904 |
-| | ↳ An agentic skills framework & software development methodology that works. | | | |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 70.8k | +585 |
-| | ↳ "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/ | | | |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 75.5k | +513 |
-| | ↳ 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. | | | |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21.5k | +290 |
-| | ↳ Cursor plugin specification and official plugins | | | |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 339.7k | +694 |
+| | ↳ Skills for Real Engineers. Straight from my .agents directory. | | | |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 91.1k | +49 |
+| | ↳ Bitcoin Core integration/staging tree | | | |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 17.3k | +231 |
+| | ↳ The Open Standard for Generative UI | | | |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 20.5k | +297 |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | 21.3k | +59 |
+| | ↳ 🎓 Um caminho para a educação autodidata em Ciência da Computação! | | | |
 
 ## 📊 本周热门 (Weekly Top 5)
 
 | 排名 | 项目 | 语言 | ⭐ Star | 📈 本周 |
 |:---:|------|:----:|-------:|-------:|
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | TypeScript | 16.4k | +1.2k |
-| | ↳ The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. | | | |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | TypeScript | 16.4k | +2.9k |
-| | ↳ A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. | | | |
-| 3 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | TypeScript | 12.6k | +1.3k |
-| | ↳ Keep your coding agent up to date with the latest web best practices | | | |
-| 4 | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 6.7k | +2.7k |
-| | ↳ Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. | | | |
-| 5 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 58.2k | +1.5k |
-| | ↳ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | | | |
+| 1 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | Lean | 1.9k | +761 |
+| 2 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | 45.5k | +2.0k |
+| | ↳ Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more | | | |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 35.4k | +9.9k |
+| | ↳ A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | | | |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | 22.1k | +4.7k |
+| | ↳ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | | | |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 80.7k | +4.5k |
+| | ↳ The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. | | | |
 
 ---
 *由 GitHub Actions 自动生成*
